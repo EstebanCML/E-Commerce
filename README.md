@@ -2,6 +2,10 @@
 
 MVP frontend de tienda de repuestos automotrices construido con HTML5 semantico, Bootstrap 5 por CDN y JavaScript vanilla modular.
 
+## Repositorio
+
+- GitHub: [https://github.com/EstebanCML/E-Commerce](https://github.com/EstebanCML/E-Commerce)
+
 ## Stack
 
 - HTML5 semantico (`header`, `nav`, `main`, `section`, `article`, `footer`)
