@@ -1,0 +1,63 @@
+# -------------------------------
+# Sistema operativo
+# -------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -------------------------------
+# Editores / IDE
+# -------------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------------
+# Entorno de Cursor / agentes locales
+# -------------------------------
+.cursor/
+.agents/
+agent-transcripts/
+terminals/
+mcps/
+
+# -------------------------------
+# Dependencias y build (si se agregan luego)
+# -------------------------------
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+
+# -------------------------------
+# Python (si se conecta backend local)
+# -------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------------
+# Archivos de entorno/secrets
+# -------------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------------
+# Logs y temporales
+# -------------------------------
+*.log
+*.tmp
+*.swp
+*.swo
+
+# -------------------------------
+# Documentacion interna del curso
+# -------------------------------
+docs/
